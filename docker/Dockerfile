@@ -6,9 +6,10 @@ ENV PYTHONUNBUFFERED=1 \
 
 WORKDIR /app
 
-# Install system dependencies: libusb for USB access, curl, and fontconfig
+# Install system dependencies: libusb for USB access, curl, fontconfig, and libatomic1 for Playwright's Node driver
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libusb-1.0-0 \
+    libatomic1 \
     curl \
     fonts-liberation \
     fonts-dejavu-core \
